@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Voice-first AI assistant for Android with natural speech, smart answers, and quick device actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
